@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XO Accounting | كورس المحاسبة الاحترافي - الرئيسية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { brandDark: '#090D16', brandNavy: '#0F172A', brandEmerald: '#10B981', brandGold: '#D4AF37' },
+                    fontFamily: { cairo: ['Cairo', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Cairo', sans-serif; background-color: #090D16; }
+        .text-gradient { background: linear-gradient(135deg, #D4AF37 0%, #10B981 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body class="text-gray-100 overflow-x-hidden flex flex-col min-h-screen">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-brandDark/90 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-3xl font-black tracking-wider flex items-center gap-2">
+                <span class="text-brandEmerald">X</span><span class="text-brandGold">O</span>
+                <span class="text-xs text-gray-400 font-semibold border-r border-gray-700 pr-2">Accounting</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-reverse space-x-8 text-sm font-medium">
+                <a href="index.html" class="text-brandEmerald font-bold">الرئيسية</a>
+                <a href="curriculum.html" class="text-gray-400 hover:text-white transition">محتوى الكورس</a>
+                <a href="instructor.html" class="text-gray-400 hover:text-white transition">عن المحاضر</a>
+                <a href="pricing.html" class="text-gray-400 hover:text-white transition">باقات الاشتراك</a>
+                <a href="contact.html" class="text-gray-400 hover:text-white transition">اتصل بنا</a>
+            </div>
+            <div class="hidden md:flex items-center gap-5">
+                <a href="https://www.facebook.com/profile.php?id=100064212726216" target="_blank" class="text-gray-400 hover:text-blue-500 text-xl transition">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="https://wa.me/201026517379" target="_blank" class="bg-gradient-to-r from-emerald-600 to-emerald-500 text-white px-6 py-2.5 rounded-full font-bold shadow-lg text-sm flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i><span>تواصل واتساب</span>
+                </a>
+            </div>
+            <button onclick="toggleMobileMenu()" class="md:hidden text-2xl text-gray-300"><i class="fa-solid fa-bars"></i></button>
+        </div>
+        <div id="mobile-menu" class="hidden bg-brandDark border-b border-gray-800 px-6 py-4 space-y-3">
+            <a href="index.html" class="block text-brandEmerald py-2">الرئيسية</a>
+            <a href="curriculum.html" class="block text-gray-300 py-2">محتوى الكورس</a>
+            <a href="instructor.html" class="block text-gray-300 py-2">عن المحاضر</a>
+            <a href="pricing.html" class="block text-gray-300 py-2">باقات الاشتراك</a>
+            <a href="contact.html" class="block text-gray-300 py-2">اتصل بنا</a>
+            <a href="https://www.facebook.com/profile.php?id=100064212726216" target="_blank" class="block text-gray-400 py-2"><i class="fa-brands fa-facebook ml-2"></i>فيسبوك</a>
+        </div>
+    </nav>
+
+    <!-- Hero Content -->
+    <main class="flex-grow pt-20">
+        <div class="relative py-24 md:py-32 flex items-center justify-center bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-brandNavy via-brandDark to-brandDark">
+            <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+                <div class="inline-flex items-center gap-2 bg-gray-800/60 border border-gray-700/50 px-4 py-1.5 rounded-full text-xs text-brandGold font-medium mb-6">
+                    <i class="fa-solid fa-star"></i><span>برنامج التطوير المالي والمهني الأقوى لعام 2026</span>
+                </div>
+                <h1 class="text-4xl md:text-6xl font-black leading-tight mb-6">ابدأ رحلتك في عالم المالية مع <br><span class="text-gradient">كورس XO للمحاسبة الاحترافية</span></h1>
+                <p class="text-gray-400 text-base md:text-xl max-w-2xl mx-auto mb-10">تأهل محاسبي ومالي شامل مبني على الحالات العملية للشركات وسوق العمل تحت إشراف الخبيرة أ. آية صلاح.</p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="pricing.html" class="w-full sm:w-auto bg-gradient-to-r from-brandEmerald to-teal-600 text-white px-8 py-4 rounded-xl font-bold shadow-xl text-center">ابدأ التعلم الآن</a>
+                    <a href="curriculum.html" class="w-full sm:w-auto bg-gray-800/40 border border-gray-750 text-gray-200 px-8 py-4 rounded-xl font-semibold text-center">تصفح محاور الدراسة</a>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-6 max-w-3xl mx-auto mt-20 pt-10 border-t border-gray-800/60">
+                    <div class="text-center"><h3 class="text-2xl md:text-3xl font-bold text-brandEmerald mb-1">+١٢٠ ساعة</h3><p class="text-gray-500 text-xs">تدريب وعمل مكثف</p></div>
+                    <div class="text-center"><h3 class="text-2xl md:text-3xl font-bold text-brandGold mb-1">٩٥%</h3><p class="text-gray-500 text-xs">نسبة توظيف الخريجين</p></div>
+                    <div class="text-center col-span-2 md:col-span-1"><h3 class="text-2xl md:text-3xl font-bold text-teal-400 mb-1">اعتماد مهني</h3><p class="text-gray-500 text-xs">تثبت كفاءتك بالشركات</p></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="py-20 bg-brandDark border-t border-gray-900">
+            <div class="max-w-6xl mx-auto px-6">
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-16">لماذا تختار برنامج XO؟</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="p-8 rounded-2xl bg-brandNavy border border-gray-800"><i class="fa-solid fa-calculator text-3xl text-brandEmerald mb-6"></i><h3 class="text-xl font-bold mb-3">حسابات حقيقية</h3><p class="text-gray-400 text-sm">التدريب يعتمد على مستندات شركات وفواتير ومخازن فعلية لتبني خبرة حقيقية.</p></div>
+                    <div class="p-8 rounded-2xl bg-brandNavy border border-gray-800"><i class="fa-solid fa-gears text-3xl text-brandGold mb-6"></i><h3 class="text-xl font-bold mb-3">دمج البرمجيات والـ ERP</h3><p class="text-gray-400 text-sm">تتعلم المحاسبة الرقمية الحديثة مع تدريب متقدم على أنظمة Excel للشركات الكبيرة.</p></div>
+                    <div class="p-8 rounded-2xl bg-brandNavy border border-gray-800"><i class="fa-solid fa-user-check text-3xl text-teal-400 mb-6"></i><h3 class="text-xl font-bold mb-3">متابعة فورية ومباشرة</h3><p class="text-gray-400 text-sm">مستشارك المالي دائمًا بجانبك للإجابة على جميع تساؤلاتك ومراجعة المشاريع.</p></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-black/40 border-t border-gray-900 py-12 text-center text-sm text-gray-500">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="text-right"><span class="text-xl font-bold text-white">XO <span class="text-brandEmerald">Accounting</span></span><p class="text-gray-600 text-xs mt-1">إشراف أ. آية صلاح</p></div>
+            <div class="flex items-center gap-6">
+                <a href="index.html" class="text-white">الرئيسية</a>
+                <a href="curriculum.html" class="hover:text-white">محتوى الكورس</a>
+                <a href="instructor.html" class="hover:text-white">عن المحاضر</a>
+                <a href="pricing.html" class="hover:text-white">الأسعار</a>
+                <a href="contact.html" class="hover:text-white">تواصل معنا</a>
+                <a href="https://www.facebook.com/profile.php?id=100064212726216" target="_blank" class="text-gray-500 hover:text-blue-500 text-lg transition"><i class="fa-brands fa-facebook"></i></a>
+            </div>
+            <p class="text-xs text-gray-600">© 2026 XO Accounting. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+    <a href="https://wa.me/201026517379" target="_blank" class="fixed bottom-6 left-6 bg-emerald-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-2xl z-50"><i class="fa-brands fa-whatsapp"></i></a>
+    <script>function toggleMobileMenu() { document.getElementById('mobile-menu').classList.toggle('hidden'); }</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا | كورس XO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>tailwind.config = { theme: { extend: { colors: { brandDark: '#090D16', brandNavy: '#0F172A', brandEmerald: '#10B981', brandGold: '#D4AF37' } } } }</script>
+    <style>body { font-family: 'Cairo', sans-serif; background-color: #090D16; }</style>
+</head>
+<body class="text-gray-100 flex flex-col min-h-screen">
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-brandDark/90 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-3xl font-black tracking-wider"><span class="text-brandEmerald">X</span><span class="text-brandGold">O</span></a>
+            <div class="hidden md:flex items-center space-x-reverse space-x-8 text-sm">
+                <a href="index.html" class="text-gray-400 hover:text-white">الرئيسية</a>
+                <a href="curriculum.html" class="text-gray-400 hover:text-white">محتوى الكورس</a>
+                <a href="instructor.html" class="text-gray-400 hover:text-white">عن المحاضر</a>
+                <a href="pricing.html" class="text-gray-400 hover:text-white">باقات الاشتراك</a>
+                <a href="contact.html" class="text-brandEmerald font-bold">اتصل بنا</a>
+            </div>
+            <div class="hidden md:flex items-center gap-5">
+                <a href="https://www.facebook.com/profile.php?id=100064212726216" target="_blank" class="text-gray-400 hover:text-blue-500 text-xl transition">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="https://wa.me/201026517379" target="_blank" class="bg-brandEmerald text-white px-6 py-2 rounded-full text-sm font-bold">واتساب</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow pt-32 pb-16 max-w-4xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-brandNavy p-6 rounded-2xl border border-gray-800">
+                <h4 class="font-bold text-lg mb-1">المراسلة المباشرة (واتساب)</h4>
+                <a href="https://wa.me/201026517379" target="_blank" class="text-brandEmerald font-bold text-sm hover:underline">اضغط لإرسال رسالة مباشرة لأستاذة آية</a>
+            </div>
+            <div class="bg-brandNavy p-6 rounded-2xl border border-gray-800">
+                <h4 class="font-bold text-lg mb-1">الاتصال الهاتفي الفوري</h4>
+                <a href="tel:01026517379" class="text-brandGold font-bold text-sm tracking-widest hover:underline">01026517379 (20+)</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-black/40 border-t border-gray-900 py-12 text-center text-sm text-gray-500">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-6 mx-auto">
+                <a href="index.html" class="text-gray-500 hover:text-white">الرئيسية</a>
+                <a href="curriculum.html" class="text-gray-500 hover:text-white">محتوى الكورس</a>
+                <a href="instructor.html" class="text-gray-500 hover:text-white">عن المحاضر</a>
+                <a href="pricing.html" class="text-gray-500 hover:text-white">الأسعار</a>
+                <a href="contact.html" class="text-white">تواصل معنا</a>
+                <a href="https://www.facebook.com/profile.php?id=100064212726216" target="_blank" class="text-gray-500 hover:text-blue-500 text-lg transition"><i class="fa-brands fa-facebook"></i></a>
+            </div>
+            <p class="text-xs text-gray-600">© 2026 XO Accounting. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+</body>
+</html>
